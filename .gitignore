@@ -1,0 +1,27 @@
+# Virtual environments
+venv/
+.venv/
+env/
+
+# Python cache and compiled files
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Environment and secrets
+.env
+.env.*
+.streamlit/secrets.toml
+
+# Temporary, log, and OS files
+*.tmp
+*.temp
+*.bak
+*.log
+.DS_Store
+Thumbs.db
+.pytest_cache/
+
+# Private student data and local CSV outputs
+data/*.csv
+!data/.gitkeep
